@@ -25,6 +25,7 @@ Masters students
    - Ameridaragheh Mohammadmahdi. Multimodal Concept Bottleneck Models with Continuous Concepts for Affect and Cognitive Load Recognition. Faculty of Informatics, Università della Svizzera italiana.
 
 **2026**
+   - Behnood Masoudi. Heart-Rate Estimation from Smart-Glasses Inertial Sensors Across Diverse Behavioral Conditions. Faculty of Informatics, Università della Svizzera italiana.
    - Zijun Zhou. Multi-modal Cognitive Load Estimation using Wearables. Faculty of Informatics, Università della Svizzera italiana.
    - Arezo Massum. Cognitive Load Estimation using EEG signals. Faculty of Informatics, Università della Svizzera italiana.
      
